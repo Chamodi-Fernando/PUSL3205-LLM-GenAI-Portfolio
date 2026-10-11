@@ -1,0 +1,26 @@
+# Secrets
+.env
+*.key
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+# Large files: models, checkpoints, datasets (GitHub limit is 100 MB per file)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.gguf
+checkpoints/
+models/
+data/raw/
+wandb/
+# OS
+.DS_Store
+Thumbs.db
+
+# Local stand-in for the Google Drive lab folders
+drive_outputs/
+data_local/
