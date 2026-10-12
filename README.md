@@ -8,7 +8,8 @@ Daily lab work for the PUSL3205 module. Each lab has its own folder containing:
 
 | Lab | Date | Topic | Notebook | Report |
 |-----|------|-------|----------|--------|
-| 01 | YYYY-MM-DD | <topic> | [lab-01.ipynb](labs/lab-01/lab-01.ipynb) | [report](labs/lab-01/report.md) |
+Lab 01 | 19 Sep 2026 | Sentiment analysis – BOW + Linear SVM | [lab-01.ipynb](labs/lab-01/lab-01.ipynb) | [report](labs/lab-01/report.md) |
+
 
 ## Repository structure
 ```
@@ -23,3 +24,13 @@ templates/           starting points for new notebooks and reports
 - **Colab (GPU):** File → Open notebook → GitHub, then select a notebook.
   Enable GPU via Runtime → Change runtime type.
 - **Local:** `pip install -r requirements.txt`, then open in VS Code / Jupyter.
+
+## Full lab outputs (Google Drive)
+
+GitHub holds the notebooks, reports and plots. Trained models, evaluation
+metrics and other output files are too large for GitHub, so they are kept in a shared Google Drive folder (view only):
+
+📁 **[PUSL3205 lab outputs on Google Drive]
+(https://drive.google.com/drive/folders/15C7eQbP99LQvbPTeWOIoKN7JGoZgatc8?usp=sharing)**
+
+Each lab's folder contains `models/`, `outputs/` (metrics, predictions) and `plots/`.
