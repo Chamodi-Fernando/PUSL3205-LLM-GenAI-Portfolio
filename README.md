@@ -9,7 +9,7 @@ Daily lab work for the PUSL3205 module. Each lab has its own folder containing:
 | Lab | Date | Topic | Notebook | Report |
 |-----|------|-------|----------|--------|
 Lab 01 | 19 Sep 2026 | Sentiment analysis – BOW + Linear SVM | [lab-01.ipynb](labs/lab-01/lab-01.ipynb) | [report](labs/lab-01/report.md) |
-
+Lab 02 | 03 Oct 2026 | LLMs in everyday challenges: Sipwise (Group 4) | N/A (presentation) | [report](labs/lab-02/report.md) |
 
 ## Repository structure
 ```
