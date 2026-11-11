@@ -1,0 +1,322 @@
+[
+  {
+    "id": "q01",
+    "type": "fact",
+    "question": "How many years is the BSc in Multimedia programme?",
+    "reference_answer": "3 years.",
+    "key_facts": [["3 year", "three year", "3-year", "three-year"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [18],
+    "answerable": true
+  },
+  {
+    "id": "q02",
+    "type": "fact",
+    "question": "What is the email address of the NSBM Faculty of Computing?",
+    "reference_answer": "soc@nsbm.lk",
+    "key_facts": [["soc@nsbm.lk"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [1],
+    "answerable": true
+  },
+  {
+    "id": "q03",
+    "type": "fact",
+    "question": "What is the phone number of the Faculty of Computing?",
+    "reference_answer": "0115446000",
+    "key_facts": [["0115446000"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [1],
+    "answerable": true
+  },
+  {
+    "id": "q04",
+    "type": "fact",
+    "question": "Which foreign universities has the Faculty of Computing partnered with?",
+    "reference_answer": "University College Dublin (Ireland), University of Plymouth (UK) and Victoria University (Australia).",
+    "key_facts": [["dublin"], ["plymouth"], ["victoria"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [2],
+    "answerable": true
+  },
+  {
+    "id": "q05",
+    "type": "fact",
+    "question": "What is the LMS URL given in the computing awards handbook?",
+    "reference_answer": "www.lmsnew.nsbm.lk",
+    "key_facts": [["lmsnew.nsbm.lk"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [1],
+    "answerable": true
+  },
+  {
+    "id": "q06",
+    "type": "fact",
+    "question": "What does the Dean suggest students download and keep for reference?",
+    "reference_answer": "The NSBM student handbook (and essential documents such as module descriptors and session plans).",
+    "key_facts": [["student handbook"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [3],
+    "answerable": true
+  },
+  {
+    "id": "q07",
+    "type": "programme_specific",
+    "question": "Is Artificial Intelligence a core or an elective module in the BSc (Hons) in Software Engineering?",
+    "reference_answer": "Elective (CS403.3, Year 4).",
+    "key_facts": [["elective"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [11],
+    "answerable": true
+  },
+  {
+    "id": "q08",
+    "type": "programme_specific",
+    "question": "Is Artificial Intelligence a core or an elective module in the BSc (Hons) in Computer Science?",
+    "reference_answer": "Core (CS403.3, Year 4).",
+    "key_facts": [["core"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [14],
+    "answerable": true
+  },
+  {
+    "id": "q09",
+    "type": "programme_specific",
+    "question": "Is Software Quality Assurance a core or an elective module in the BSc (Hons) in Software Engineering?",
+    "reference_answer": "Core (SE304.3, Year 3).",
+    "key_facts": [["core"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [10],
+    "answerable": true
+  },
+  {
+    "id": "q10",
+    "type": "programme_specific",
+    "question": "Is Software Quality Assurance a core or an elective module in the BSc in Management Information Systems?",
+    "reference_answer": "Elective (SE304.3, Year 3).",
+    "key_facts": [["elective"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [7],
+    "answerable": true
+  },
+  {
+    "id": "q11",
+    "type": "programme_specific",
+    "question": "Is Cryptography a core or an elective module in the BSc (Hons) in Computer Science?",
+    "reference_answer": "Elective (CS302.3, Year 3).",
+    "key_facts": [["elective"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [13],
+    "answerable": true
+  },
+  {
+    "id": "q12",
+    "type": "programme_specific",
+    "question": "What is the academic progression after the BSc in Multimedia?",
+    "reference_answer": "MSc and PhD (no MBA is listed for Multimedia).",
+    "key_facts": [["msc"], ["phd"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [18],
+    "answerable": true
+  },
+  {
+    "id": "q13",
+    "type": "table_lookup",
+    "question": "What is the module code of the final-year honours award project in the BSc (Hons) in Computer Networks?",
+    "reference_answer": "CN401.6 - CN Honours Award Project (6 credits, Year 4, Core).",
+    "key_facts": [["cn401"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [17],
+    "answerable": true
+  },
+  {
+    "id": "q14",
+    "type": "table_lookup",
+    "question": "What is the module code of the Computer Science honours award project?",
+    "reference_answer": "CS401.6 - CS Honours Award Project (6 credits, Year 4, Core).",
+    "key_facts": [["cs401"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [14],
+    "answerable": true
+  },
+  {
+    "id": "q15",
+    "type": "table_lookup",
+    "question": "What is the module code of the MIS Special Award Project?",
+    "reference_answer": "IS405.6 - MIS Special Award Project (6 credits, Year 4, Core).",
+    "key_facts": [["is405"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [8],
+    "answerable": true
+  },
+  {
+    "id": "q16",
+    "type": "table_lookup",
+    "question": "In which year of the BSc (Hons) in Computer Networks is Network Security taught, and what is its module code?",
+    "reference_answer": "Year 2, CN204.3 (Core).",
+    "key_facts": [["cn204"], ["year 2", "year 02", "second year", "2nd year"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [16],
+    "answerable": true
+  },
+  {
+    "id": "q17",
+    "type": "table_lookup",
+    "question": "In which year of the BSc (Hons) in Software Engineering is Software Verification and Validation taught, and what is its module code?",
+    "reference_answer": "Year 3, SE309.3 (Core).",
+    "key_facts": [["se309"], ["year 3", "year 03", "third year", "3rd year"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [10],
+    "answerable": true
+  },
+  {
+    "id": "q18",
+    "type": "table_lookup",
+    "question": "Which degree programme includes the module Bio Informatics?",
+    "reference_answer": "BSc (Hons) in Computer Science (CS406.3, Year 4 elective).",
+    "key_facts": [["computer science"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [14],
+    "answerable": true
+  },
+  {
+    "id": "q19",
+    "type": "table_lookup",
+    "question": "Which degree programme includes the module Voice and Video over IP?",
+    "reference_answer": "BSc (Hons) in Computer Networks (CN205.3, Year 2 core).",
+    "key_facts": [["computer networks"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [16],
+    "answerable": true
+  },
+  {
+    "id": "q20",
+    "type": "list",
+    "question": "List the UGC-approved degree programmes offered by the NSBM Faculty of Computing.",
+    "reference_answer": "BSc in Management Information Systems (Special), BSc (Hons) in Software Engineering, BSc (Hons) in Computer Science, BSc (Hons) in Computer Networks, BSc in Multimedia.",
+    "key_facts": [["management information systems", "mis"], ["software engineering"], ["computer science"], ["computer networks"], ["multimedia"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [4, 5],
+    "answerable": true
+  },
+  {
+    "id": "q21",
+    "type": "list",
+    "question": "List the core Year 4 modules of the BSc (Hons) in Computer Networks.",
+    "reference_answer": "CN402.3 Enterprise Networks, CN406.3 Disaster Recovery and High Availability Techniques, CN401.6 CN Honours Award Project, CN403.3 Intrusion Prevention, Detection & Response.",
+    "key_facts": [["enterprise networks", "cn402"], ["disaster recovery", "cn406"], ["award project", "cn401"], ["intrusion", "cn403"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [17],
+    "answerable": true
+  },
+  {
+    "id": "q22",
+    "type": "list",
+    "question": "List the core Year 4 modules of the BSc (Hons) in Computer Science.",
+    "reference_answer": "CS403.3 Artificial Intelligence, CS402.3 Computer Graphics and Visualization, CS404.3 Parallel and Distributed Computing, CS401.6 CS Honours Award Project.",
+    "key_facts": [["artificial intelligence", "cs403"], ["computer graphics", "cs402"], ["parallel and distributed", "cs404"], ["award project", "cs401"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [14],
+    "answerable": true
+  },
+  {
+    "id": "q23",
+    "type": "list",
+    "question": "What career prospects are listed for BSc (Hons) in Computer Networks graduates?",
+    "reference_answer": "Network Administrator, Network Engineer, Network Analyst, IT/Systems Support Engineer, Network Architect, VoIP Engineer.",
+    "key_facts": [["network administrator"], ["network engineer"], ["network architect"], ["voip"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [15],
+    "answerable": true
+  },
+  {
+    "id": "q24",
+    "type": "rule",
+    "question": "Does the internship module count towards the GPA for the award classification?",
+    "reference_answer": "No. It does not contribute to the GPA calculation, but it contributes to the credit requirement at Level 3.",
+    "key_facts": [["not contribute", "doesn't contribute", "not count", "doesn't count", "not included", "does not affect", "doesn't affect"], ["credit"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [8, 11, 14, 17],
+    "answerable": true
+  },
+  {
+    "id": "q25",
+    "type": "rule",
+    "question": "How long is the internship in the BSc in Multimedia programme, and in which year is it done?",
+    "reference_answer": "A mandatory 90-day internship in the 3rd year.",
+    "key_facts": [["90"], ["year 3", "3rd year", "third year", "year 03"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [18],
+    "answerable": true
+  },
+  {
+    "id": "q26",
+    "type": "cross_section",
+    "question": "Which degree programmes in the Faculty of Computing are 3 years long instead of 4?",
+    "reference_answer": "Only the BSc in Multimedia (3 years); the other four programmes are 4 years.",
+    "key_facts": [["multimedia"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [6, 9, 12, 15, 18],
+    "answerable": true
+  },
+  {
+    "id": "q27",
+    "type": "cross_section",
+    "question": "Which degree programmes offer Entrepreneurship (BS402.3) as an elective?",
+    "reference_answer": "BSc in Management Information Systems, BSc (Hons) in Computer Science and BSc (Hons) in Computer Networks (Year 4 elective). (Multimedia has a separate core Entrepreneurship module, MM 1032.)",
+    "key_facts": [["management information systems", "mis"], ["computer science"], ["computer networks"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [8, 14, 17],
+    "answerable": true
+  },
+  {
+    "id": "q28",
+    "type": "cross_section",
+    "question": "What does the BSc in Management Information Systems programme combine, and what career prospects does it list?",
+    "reference_answer": "It combines computing and business. Careers include Software Engineer, Business Analyst, QA Engineer, UI Engineer, System Support Engineer, Web Design, IT Management Interns and Project Managers.",
+    "key_facts": [["business"], ["computing"], ["business analyst"]],
+    "document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+    "gold_pages": [6],
+    "answerable": true
+  },
+  {
+    "id": "q29",
+    "type": "unanswerable",
+    "question": "What are the tuition fees for the BSc (Hons) in Computer Science?",
+    "reference_answer": "Not in the documents - the assistant should abstain.",
+    "key_facts": [],
+    "document": null,
+    "gold_pages": [],
+    "answerable": false
+  },
+  {
+    "id": "q30",
+    "type": "unanswerable",
+    "question": "What is the name of the Dean of the Faculty of Computing?",
+    "reference_answer": "Not in the documents (the message is only signed 'Dean') - the assistant should abstain.",
+    "key_facts": [],
+    "document": null,
+    "gold_pages": [],
+    "answerable": false
+  },
+  {
+    "id": "q31",
+    "type": "unanswerable",
+    "question": "What minimum GPA is required for a First Class honours degree?",
+    "reference_answer": "Not in the documents - the assistant should abstain.",
+    "key_facts": [],
+    "document": null,
+    "gold_pages": [],
+    "answerable": false
+  },
+  {
+    "id": "q32",
+    "type": "unanswerable",
+    "question": "When does the next intake for the computing degrees start?",
+    "reference_answer": "Not in the documents - the assistant should abstain.",
+    "key_facts": [],
+    "document": null,
+    "gold_pages": [],
+    "answerable": false
+  }
+]

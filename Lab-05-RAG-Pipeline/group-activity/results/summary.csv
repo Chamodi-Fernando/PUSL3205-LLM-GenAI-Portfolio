@@ -1,0 +1,4 @@
+﻿run,strategy,date,chunks_embedded,avg_chunk_chars,questions,hit_rate,mrr,answer_accuracy,key_fact_score,abstention_accuracy,false_abstention_rate,overall_accuracy,avg_context_chars,avg_retrieval_ms,avg_generation_s,settings
+fixed_1000_250,Fixed-size,2026-10-31 15:15,34,791,32,0.964,0.738,0.679,0.768,1,0.071,0.719,3376,86.8,1.665,"chunk=1000/250, k=4, clean=True"
+section_1000_250,Section-based,2026-10-31 15:16,32,915,32,1,0.938,0.679,0.792,1,0.036,0.719,3817,80.9,1.748,"chunk=1000/250, k=4, clean=True"
+parent_child_c400_50_p4000,Parent-child,2026-10-31 15:17,72,344,32,0.893,0.774,0.536,0.578,1,0.214,0.594,5459,81.8,1.71,"child=400/50, parent_max=4000, child_k=10, parent_k=3, clean=True"

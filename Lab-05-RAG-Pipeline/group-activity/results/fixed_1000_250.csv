@@ -1,0 +1,80 @@
+﻿id,type,question,answerable,hit,reciprocal_rank,retrieved_pages,gold_pages,correct,key_fact_score,abstained,manual_correct,context_chars,retrieval_s,generation_s,answer,reference_answer
+q01,fact,How many years is the BSc in Multimedia programme?,True,1,1.0,page 18; page 18; page 6; page 12,18,1,1.0,0,1,3273,0.191,1.02,The BSc in Multimedia programme is a 3-year degree program.,3 years.
+q02,fact,What is the email address of the NSBM Faculty of Computing?,True,1,1.0,page 1; page 3; page 2; page 3,1,1,1.0,0,1,2791,0.051,1.07,The email address of the NSBM Faculty of Computing is soc@nsbm.lk.,soc@nsbm.lk
+q03,fact,What is the phone number of the Faculty of Computing?,True,1,1.0,page 1; page 2; page 2; page 3,1,1,1.0,0,1,3022,0.047,0.92,The phone number of the Faculty of Computing is 0115446000.,0115446000
+q04,fact,Which foreign universities has the Faculty of Computing partnered with?,True,1,1.0,page 2; page 1; page 2; page 3,2,1,1.0,0,1,3022,0.127,1.98,"According to the provided context, the Faculty of Computing at NSBM Green University Town has partnered with the following foreign universities:
+
+1. University College Dublin in Ireland
+2. University of Plymouth in UK
+3. Victoria University in Australia","University College Dublin (Ireland), University of Plymouth (UK) and Victoria University (Australia)."
+q05,fact,What is the LMS URL given in the computing awards handbook?,True,1,1.0,page 1; page 3; page 9; page 12,1,1,1.0,0,1,2634,0.046,1.15,The LMS URL given in the computing awards handbook is: www.lmsnew.nsbm.lk,www.lmsnew.nsbm.lk
+q06,fact,What does the Dean suggest students download and keep for reference?,True,1,1.0,page 3; page 3; page 3; page 1,3,1,1.0,0,1,2986,0.052,1.38,The Dean suggests that students download and keep the NSBM student handbook for reference and familiarize themselves with the range of information it contains.,The NSBM student handbook (and essential documents such as module descriptors and session plans).
+q07,programme_specific,Is Artificial Intelligence a core or an elective module in the BSc (Hons) in Software Engineering?,True,1,0.25,page 14; page 9; page 10; page 11,11,1,1.0,0,1,4051,0.046,1.84,"According to the provided context, Artificial Intelligence (CS403.3) is listed as an elective module in the BSc (Hons) in Software Engineering program.","Elective (CS403.3, Year 4)."
+q08,programme_specific,Is Artificial Intelligence a core or an elective module in the BSc (Hons) in Computer Science?,True,1,1.0,page 14; page 11; page 12; page 16,14,1,1.0,0,1,3912,0.131,1.26,"According to the context, Artificial Intelligence (CS403.3) is listed as a Core module.","Core (CS403.3, Year 4)."
+q09,programme_specific,Is Software Quality Assurance a core or an elective module in the BSc (Hons) in Software Engineering?,True,1,0.333,page 9; page 9; page 10; page 7,10,1,1.0,0,1,3696,0.082,1.72,"According to the provided context, Software Quality Assurance (SE304.3) is a Core module in the BSc (Hons) in Software Engineering program.","Core (SE304.3, Year 3)."
+q10,programme_specific,Is Software Quality Assurance a core or an elective module in the BSc in Management Information Systems?,True,1,0.25,page 6; page 6; page 5; page 7,7,1,1.0,0,1,2602,0.074,1.79,"According to the provided context, Software Quality Assurance (SE304.3) is listed as an elective module, not a core module, in the BSc in Management Information Systems (Special) program.","Elective (SE304.3, Year 3)."
+q11,programme_specific,Is Cryptography a core or an elective module in the BSc (Hons) in Computer Science?,True,1,0.5,page 16; page 13; page 7; page 12,13,0,0.0,0,0,3559,0.05,1.19,"According to the context, CS302.3 Cryptography is a Core module.","Elective (CS302.3, Year 3)."
+q12,programme_specific,What is the academic progression after the BSc in Multimedia?,True,1,1.0,page 18; page 18; page 12; page 6,18,1,1.0,0,1,3273,0.124,1.04,"According to the provided context, the academic progression after the BSc in Multimedia is:
+
+MSc, PhD",MSc and PhD (no MBA is listed for Multimedia).
+q13,table_lookup,What is the module code of the final-year honours award project in the BSc (Hons) in Computer Networks?,True,0,0.0,page 15; page 15; page 9; page 12,17,0,0.0,1,0,3648,0.153,0.88,I couldn't find that in the provided documents.,"CN401.6 - CN Honours Award Project (6 credits, Year 4, Core)."
+q14,table_lookup,What is the module code of the Computer Science honours award project?,True,1,0.5,page 12; page 14; page 12; page 11,14,1,1.0,0,0,3884,0.145,1.86,"According to [Source 1] and [Source 4], the module code of the Computer Science honours award project is CS401.6 and SE401.6 respectively.","CS401.6 - CS Honours Award Project (6 credits, Year 4, Core)."
+q15,table_lookup,What is the module code of the MIS Special Award Project?,True,1,1.0,page 8; page 11; page 14; page 17,8,1,1.0,0,1,4043,0.055,1.35,The module code of the MIS Special Award Project is IS405.6.,"IS405.6 - MIS Special Award Project (6 credits, Year 4, Core)."
+q16,table_lookup,"In which year of the BSc (Hons) in Computer Networks is Network Security taught, and what is its module code?",True,1,0.333,page 15; page 15; page 16; page 16,16,0,0.5,0,0,3660,0.087,1.72,"According to the provided context, Network Security is taught in the first year of the BSc (Hons) in Computer Networks. Its module code is CN204.3.","Year 2, CN204.3 (Core)."
+q17,table_lookup,"In which year of the BSc (Hons) in Software Engineering is Software Verification and Validation taught, and what is its module code?",True,1,0.5,page 9; page 10; page 9; page 10,10,1,1.0,0,1,3682,0.137,1.94,"According to the provided context, Software Verification and Validation is taught in the third year of the BSc (Hons) in Software Engineering. Its module code is SE309.3.","Year 3, SE309.3 (Core)."
+q18,table_lookup,Which degree programme includes the module Bio Informatics?,True,1,1.0,page 14; page 4; page 7; page 6,14,1,1.0,0,1,3509,0.099,1.67,"According to the context, the module Bio Informatics (CS406.3) is part of the Bachelor of Science (Honours) in Computer Science programme.","BSc (Hons) in Computer Science (CS406.3, Year 4 elective)."
+q19,table_lookup,Which degree programme includes the module Voice and Video over IP?,True,1,1.0,page 16; page 17; page 19; page 11,16,0,0.0,0,0,3716,0.071,2.03,"According to the provided context, the module ""Voice and Video over IP"" is part of the following degree program:
+
+CN202.3
+Network Management
+3
+Core","BSc (Hons) in Computer Networks (CN205.3, Year 2 core)."
+q20,list,List the UGC-approved degree programmes offered by the NSBM Faculty of Computing.,True,1,0.333,page 1; page 3; page 5; page 12,"4, 5",1,1.0,0,1,2643,0.053,3.29,"According to [Source 3], the UGC-approved degree programmes offered by the NSBM Faculty of Computing are:
+
+1. BSc in Management Information Systems (Special)
+2. BSc (Hons) in Software Engineering
+3. BSc (Hons) in Computer Science
+4. BSc (Hons) in Computer Networks
+5. BSc in Multimedia","BSc in Management Information Systems (Special), BSc (Hons) in Software Engineering, BSc (Hons) in Computer Science, BSc (Hons) in Computer Networks, BSc in Multimedia."
+q21,list,List the core Year 4 modules of the BSc (Hons) in Computer Networks.,True,1,0.333,page 15; page 15; page 17; page 11,17,0,0.75,0,0,3831,0.055,2.89,"According to the provided context, the core Year 4 modules of the BSc (Hons) in Computer Networks are:
+
+1. CN402.3 - Enterprise Networks
+2. CN403.3 - Intrusion Prevention, Detection & Response
+3. CN401.6 - CN Honours Award Project","CN402.3 Enterprise Networks, CN406.3 Disaster Recovery and High Availability Techniques, CN401.6 CN Honours Award Project, CN403.3 Intrusion Prevention, Detection & Response."
+q22,list,List the core Year 4 modules of the BSc (Hons) in Computer Science.,True,1,0.333,page 12; page 12; page 14; page 17,14,0,0.75,0,0,3846,0.062,3.39,"According to the provided context, the core Year 4 modules of the BSc (Hons) in Computer Science are:
+
+1. CS402.3 Computer Graphics and Visualization
+2. CS404.3 Parallel and Distributed Computing
+3. CS405.3 Data Warehousing and Data Mining
+4. CS407.3 Internet of Things
+5. CS401.6 CS Honours Award Project","CS403.3 Artificial Intelligence, CS402.3 Computer Graphics and Visualization, CS404.3 Parallel and Distributed Computing, CS401.6 CS Honours Award Project."
+q23,list,What career prospects are listed for BSc (Hons) in Computer Networks graduates?,True,1,1.0,page 15; page 15; page 9; page 5,15,1,1.0,0,1,2937,0.077,2.48,"According to the provided context, the career prospects listed for BSc (Hons) in Computer Networks graduates are:
+
+1. Network Administrator
+2. Network Engineer
+3. Network Analyst
+4. IT/Systems Support Engineer
+5. Network Architect
+6. VoIP Engineer.","Network Administrator, Network Engineer, Network Analyst, IT/Systems Support Engineer, Network Architect, VoIP Engineer."
+q24,rule,Does the internship module count towards the GPA for the award classification?,True,1,1.0,page 11; page 14; page 17; page 8,"8, 11, 14, 17",0,0.5,0,1,4043,0.048,1.73,"According to the provided context, the internship module does not contribute to the GPA calculation for the determination of the Award classification.","No. It does not contribute to the GPA calculation, but it contributes to the credit requirement at Level 3."
+q25,rule,"How long is the internship in the BSc in Multimedia programme, and in which year is it done?",True,1,1.0,page 18; page 18; page 6; page 6,18,1,1.0,0,1,3475,0.059,1.7,"According to the provided context, the internship in the BSc in Multimedia programme is a mandatory 90-day internship program, and it is done in the 3rd year of the program.",A mandatory 90-day internship in the 3rd year.
+q26,cross_section,Which degree programmes in the Faculty of Computing are 3 years long instead of 4?,True,1,1.0,page 6; page 12; page 12; page 2,"6, 9, 12, 15, 18",0,0.0,1,0,3866,0.084,0.91,I couldn't find that in the provided documents.,Only the BSc in Multimedia (3 years); the other four programmes are 4 years.
+q27,cross_section,Which degree programmes offer Entrepreneurship (BS402.3) as an elective?,True,1,1.0,page 8; page 17; page 14; page 11,"8, 14, 17",0,0.0,0,0,4043,0.079,3.46,"According to the provided context, Entrepreneurship (BS402.3) is offered as an elective in the following degree programmes:
+
+1. Business Policy and Strategy (BS401.3)
+2. Entrepreneurship (BS402.3) itself is listed as an elective, but it is unclear if it is also offered as an elective in other programmes.
+3. Enterprise Networks (CN402.3)","BSc in Management Information Systems, BSc (Hons) in Computer Science and BSc (Hons) in Computer Networks (Year 4 elective). (Multimedia has a separate core Entrepreneurship module, MM 1032.)"
+q28,cross_section,"What does the BSc in Management Information Systems programme combine, and what career prospects does it list?",True,1,1.0,page 6; page 6; page 5; page 6,6,1,1.0,0,1,2775,0.114,2.73,"According to the provided context, the BSc in Management Information Systems (Special) programme combines computing and business disciplines. The career prospects listed for this programme include:
+
+1. Software Engineer
+2. Business Analyst
+3. Quality Assurance Engineer
+4. UI Engineer
+5. System Support Engineer
+6. Web Design
+7. IT Management Interns
+8. Project managers","It combines computing and business. Careers include Software Engineer, Business Analyst, QA Engineer, UI Engineer, System Support Engineer, Web Design, IT Management Interns and Project Managers."
+q29,unanswerable,What are the tuition fees for the BSc (Hons) in Computer Science?,False,,,page 12; page 5; page 4; page 12,,1,,1,1,2683,0.094,0.72,I couldn't find that in the provided documents.,Not in the documents - the assistant should abstain.
+q30,unanswerable,What is the name of the Dean of the Faculty of Computing?,False,,,page 1; page 2; page 2; page 3,,1,,1,1,3022,0.089,0.58,I couldn't find that in the provided documents.,Not in the documents (the message is only signed 'Dean') - the assistant should abstain.
+q31,unanswerable,What minimum GPA is required for a First Class honours degree?,False,,,page 12; page 6; page 5; page 15,,1,,1,1,2861,0.107,0.76,I couldn't find that in the provided documents.,Not in the documents - the assistant should abstain.
+q32,unanswerable,When does the next intake for the computing degrees start?,False,,,page 6; page 1; page 3; page 10,,1,,1,1,3048,0.088,0.84,I couldn't find that in the provided documents.,Not in the documents - the assistant should abstain.

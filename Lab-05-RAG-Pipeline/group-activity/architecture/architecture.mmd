@@ -1,0 +1,35 @@
+flowchart LR
+    subgraph IDX["1 · Indexing (offline, once per strategy)"]
+        direction TB
+        PDF["NSBM PDFs<br/>data/pdfs"] --> EXT["PyMuPDF extraction<br/>lines + font sizes"]
+        EXT --> CLN["Cleaning<br/>repeated headers, dot leaders"]
+        CLN --> FX["A · Fixed-size<br/>1000 chars / 250 overlap<br/>per page"]
+        CLN --> SEC["Heading detection<br/>font size ≥ body + 2.5pt<br/>→ sections + titles"]
+        SEC --> SB["B · Section-based<br/>≤1000-char pieces<br/>+ [Section: title] prefix"]
+        SEC --> PC["C · Parent-child<br/>parents = sections<br/>children = 400 chars"]
+        FX --> EMB["Embedding<br/>qwen3-embedding:0.6b<br/>(Ollama)"]
+        SB --> EMB
+        PC -- "children only" --> EMB
+        PC -- "parents" --> JS[("parents JSON")]
+        EMB --> DB[("ChromaDB<br/>one collection<br/>per strategy")]
+    end
+    subgraph QRY["2 · Question answering (online)"]
+        direction TB
+        Q["User question"] --> QE["Embed question"]
+        QE --> VS["Vector search"]
+        VS --> R1["A / B: top-4 chunks"]
+        VS --> R2["C: top-10 children<br/>→ top-3 unique parents"]
+        R1 --> PR["Prompt<br/>numbered [Source N] context<br/>answer-only-from-context rules"]
+        R2 --> PR
+        PR --> LLM["Llama 3.2 3B<br/>temperature 0"]
+        LLM --> ANS["Answer + cited sources"]
+    end
+    subgraph EV["3 · Evaluation"]
+        direction TB
+        QS["questions.json<br/>32 Qs, reference answers,<br/>gold pages"] --> E["eval/evaluate.py"]
+        E --> M["Hit rate · MRR · answer accuracy<br/>abstention · context size · latency"]
+        M --> CSV["results/*.csv → this notebook"]
+    end
+    DB --> VS
+    JS --> R2
+    ANS --> E

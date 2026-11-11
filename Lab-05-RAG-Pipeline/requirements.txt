@@ -1,0 +1,12 @@
+# Lab 05 local environment (Python 3.12 or 3.13). Ollama is installed separately.
+langchain
+langchain-community
+langchain-ollama
+langchain-chroma
+pymupdf
+streamlit
+fastembed
+# for the group-activity analysis notebook
+pandas
+matplotlib
+ipykernel

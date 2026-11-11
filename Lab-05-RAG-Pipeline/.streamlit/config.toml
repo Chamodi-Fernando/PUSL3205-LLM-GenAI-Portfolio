@@ -1,0 +1,11 @@
+# Streamlit theme for the Lab 05 chat app (read when running `streamlit run src/app.py`
+# from the Lab-05-RAG-Pipeline folder). Extra styling is in the CSS inside src/app.py.
+[theme]
+base = "light"
+primaryColor = "#14794f"
+backgroundColor = "#f7f6f2"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1d2422"
+
+[browser]
+gatherUsageStats = false
