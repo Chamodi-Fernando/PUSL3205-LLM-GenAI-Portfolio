@@ -1,13 +1,18 @@
-# Lab 01 Report — Sentiment Analysis Using Traditional Machine Learning
+# Lab 01 — Sentiment Analysis Using Traditional Machine Learning
 
-**Module:** PUSL3205 Large Language Models and Generative AI
-**Student:** ICKS Fernando
-**Date:** 19 September 2026
-**Notebook:** [`lab-01.ipynb`](lab-01.ipynb)
+| | |
+|---|---|
+| **Laboratory session** | Lab 01 — Sentiment Analysis Using Traditional Machine Learning (Bag of Words + Linear SVM) |
+| **Module** | PUSL3205 Large Language Models and Generative AI |
+| **Student** | ICKS Fernando |
+| **Date** | 19 September 2026 |
+| **Type** | Individual, notebook |
+| **Environment** | Google Colab, Python 3 (pandas, NLTK, scikit-learn) |
+| **Notebook** | [`notebooks/lab-01.ipynb`](notebooks/lab-01.ipynb) |
 
 ---
 
-## 1. Introduction
+## 1. Objective
 
 Sentiment analysis is the task of deciding whether a piece of text expresses a positive or a negative opinion. The aim of this lab was to practise the basic natural language processing (NLP) pipeline by building a sentence-level sentiment classifier with traditional machine learning, before moving on to Large Language Models later in the module.
 
@@ -21,7 +26,7 @@ The pipeline has six stages:
 
 The resulting model also serves as a baseline for comparing more advanced language models in later labs.
 
-## 2. Method
+## 2. Tasks and Implementation
 
 **Dataset.** The UCI *Sentiment Labelled Sentences* dataset (Kotzias et al., 2015) contains review sentences from three sources: Amazon (mobile phone products), IMDb (movies) and Yelp (restaurants). Each sentence is labelled 1 (positive) or 0 (negative), and each source contributes 1,000 sentences split evenly between the two classes. The three sources were combined. The IMDb file contains quotation marks that break default parsing, so it was read with quote handling disabled, which ensured all 1,000 rows loaded. After removing 17 exact duplicates and one sentence that became empty after cleaning, 2,982 sentences remained.
 
@@ -39,7 +44,7 @@ The result was stored in a new `clean_text` column. Stopwords were not removed b
 
 **Model and evaluation.** A `LinearSVC` (C = 1.0) was trained on the BOW features. It was evaluated on the test set using accuracy, precision, recall, F1 score and a confusion matrix. The fitted vectorizer and SVM were saved together as a single `joblib` pipeline.
 
-## 3. Results
+## 3. Results and Evidence
 
 **Data exploration.**
 - **Class balance:** the dataset is balanced (Figure 1), so accuracy is a fair headline metric and random guessing would score about 50%.
@@ -47,13 +52,13 @@ The result was stored in a new `clean_text` column. Stopwords were not removed b
 - **Frequent words:** the most frequent words show clear sentiment patterns (Figure 3). *Great*, *good*, *best* and *love* dominate positive reviews, while *not*, *bad* and *dont* dominate negative ones.
 - **Negation:** a negation word appears in 33.9% of negative sentences but only 10.0% of positive sentences.
 
-![Figure 1 – Number of sentences per source and sentiment](images/01_class_balance.png)
+![Figure 1 – Number of sentences per source and sentiment](results/01_class_balance.png)
 *Figure 1. Class balance per source.*
 
-![Figure 2 – Sentence length by sentiment](images/02_sentence_length.png)
+![Figure 2 – Sentence length by sentiment](results/02_sentence_length.png)
 *Figure 2. Distribution of sentence length (words after cleaning) for each class.*
 
-![Figure 3 – Top 15 words per sentiment](images/03_top_words_by_sentiment.png)
+![Figure 3 – Top 15 words per sentiment](results/03_top_words_by_sentiment.png)
 *Figure 3. Most frequent words in positive and negative reviews (stopwords removed, negations kept).*
 
 **Model performance.**
@@ -69,15 +74,15 @@ The result was stored in a new `clean_text` column. Stopwords were not removed b
 
 On the test set, the model misclassified 121 of 597 sentences: 59 false positives and 62 false negatives (Figure 4). Figure 5 shows the words with the largest positive and negative SVM weights.
 
-![Figure 4 – Confusion matrix](images/04_confusion_matrix.png)
+![Figure 4 – Confusion matrix](results/04_confusion_matrix.png)
 *Figure 4. Confusion matrix on the test set.*
 
-![Figure 5 – Top SVM word weights](images/05_svm_top_word_weights.png)
+![Figure 5 – Top SVM word weights](results/05_svm_top_word_weights.png)
 *Figure 5. The 15 most positive and 15 most negative SVM word weights.*
 
 **New sentences.** The model correctly classified sentences with clear sentiment words, such as *"The food was absolutely amazing and the staff were so friendly!"* (positive) and *"Worst phone I have ever bought, a total waste of money."* (negative). It also correctly labelled *"The movie was not good."* as negative, although with low confidence. It failed on *"Not bad at all, I actually enjoyed it."*, which it predicted as negative, and on the sarcastic *"Oh great, it broke after just one day."*, which it predicted as positive.
 
-## 4. Discussion
+## 4. Observations
 
 **Overall performance.**
 - **Accuracy:** the classifier reached about 80% test accuracy, well above the 50% chance level.
@@ -103,13 +108,15 @@ Figure 5 shows this directly:
 - **Add word pairs (bigrams)** to capture short phrases such as *not good*.
 - **Use context-aware models** such as transformers, which address word order and context directly.
 
-## 5. Conclusion
+## 5. Learning Outcomes
+
+### Summary
 
 A Bag of Words representation combined with a Linear SVM produced a fast, interpretable sentiment classifier. It achieved 79.7% accuracy and an F1 score of 79.6% on unseen review sentences.
 
 The model learns many genuine sentiment words, but it overfits the small training set because the vocabulary is larger than the number of examples. Because it ignores word order, it fails on negation and sarcasm. These weaknesses explain why modern NLP relies on context-aware language models.
 
-## 6. Reflection
+### What I learned
 
 This lab helped me understand that text has to be converted into numbers before a machine learning model can use it, and how much the cleaning and vectorisation choices matter.
 
@@ -117,7 +124,7 @@ The most useful lesson was about overfitting. A near-perfect training score look
 
 I also learned to fit the vectorizer on the training data only, to avoid data leakage. Testing my own sentences showed clearly why negation and sarcasm are hard for simple word-count models.
 
-## 7. References
+## References
 
 1. Kotzias, D., Denil, M., de Freitas, N. and Smyth, P. (2015) 'From Group to Individual Labels Using Deep Features', *Proceedings of the 21st ACM SIGKDD International Conference on Knowledge Discovery and Data Mining*. Dataset: UCI Machine Learning Repository, *Sentiment Labelled Sentences*. Available at: https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences
 2. Pedregosa, F. et al. (2011) 'Scikit-learn: Machine Learning in Python', *Journal of Machine Learning Research*, 12, pp. 2825–2830.

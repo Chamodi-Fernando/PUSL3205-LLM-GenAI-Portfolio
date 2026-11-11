@@ -1,0 +1,9 @@
+sentence,prediction,score,known_words
+The food was absolutely amazing and the staff were so friendly!,positive,2.085,11/11
+"Worst phone I have ever bought, a total waste of money.",negative,-2.486,9/11
+The battery lasts all day and the screen is beautiful.,positive,1.053,10/10
+The movie was boring and far too long.,negative,-1.243,8/8
+The movie was not good.,negative,-0.256,5/5
+"Not bad at all, I actually enjoyed it.",negative,-1.009,7/8
+"Oh great, it broke after just one day.",positive,0.183,8/8
+The cinematography was breathtaking.,positive,0.221,3/4

@@ -1,0 +1,23 @@
+{
+  "lab": "Lab01",
+  "model": "CountVectorizer (BOW) + LinearSVC(C=1.0)",
+  "run_at": "2026-10-12T16:38:11",
+  "scikit_learn_version": "1.6.1",
+  "dataset_rows": 2982,
+  "train_size": 2385,
+  "test_size": 597,
+  "vocabulary_size": 4460,
+  "train_accuracy": 0.9975,
+  "test_metrics": {
+    "accuracy": 0.7973,
+    "precision": 0.8,
+    "recall": 0.7919,
+    "f1": 0.796
+  },
+  "confusion_matrix": {
+    "TP": 236,
+    "FN": 62,
+    "FP": 59,
+    "TN": 240
+  }
+}

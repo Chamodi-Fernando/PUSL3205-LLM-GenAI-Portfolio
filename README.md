@@ -1,36 +1,58 @@
-# PUSL3205 – LLM & Generative AI: Lab Portfolio
+# PUSL3205 – Large Language Models and Generative AI: Practical Portfolio
 
-**Student:** ICKS Fernando (31358/10967060)
+| | |
+|---|---|
+| **Student** | ICKS Fernando (31358/10967060) |
+| **Module** | PUSL3205 Large Language Models and Generative AI |
+| **Module leader** | Ms. Thilini Bakmeedeniya |
+| **Assessment** | P1 – Practical Portfolio |
 
-Daily lab work for the PUSL3205 module. Each lab has its own folder containing:
-- a **notebook** (code with markdown explanations, ending in a summary), and
-- a **written report** describing the aim, method, results and findings.
+This repository is my practical portfolio for PUSL3205, updated progressively throughout the module. Each laboratory session has its own folder. Every folder has a `README.md` that documents the lab under five headings:
 
-| Lab | Date | Topic | Notebook | Report |
-|-----|------|-------|----------|--------|
-Lab 01 | 19 Sep 2026 | Sentiment analysis – BOW + Linear SVM | [lab-01.ipynb](labs/lab-01/lab-01.ipynb) | [report](labs/lab-01/report.md) |
-Lab 02 | 03 Oct 2026 | LLMs in everyday challenges: Sipwise (Group 4) | N/A (presentation) | [report](labs/lab-02/report.md) |
+1. Objective
+2. Tasks and Implementation
+3. Results and Evidence
+4. Observations
+5. Learning Outcomes
+
+The README is supported by the lab's notebooks or code, results and screenshots.
+
+## Laboratory sessions
+
+| Lab | Title | Date | Type | Documentation |
+|-----|-------|------|------|---------------|
+| 01 | Sentiment analysis with traditional ML (Bag of Words + Linear SVM) | 19 Sep 2026 | Individual, notebook | [Lab-01-Machine-Learning](Lab-01-Machine-Learning/README.md) |
+| 02 | LLMs in everyday life: *Sipwise* | 03 Oct 2026 | Group activity (Group 4) | [Lab-02-LLM-Everyday-Life](Lab-02-LLM-Everyday-Life/README.md) |
+| 03 | Developing a tiny Transformer language model | | Individual, notebook | [Lab-03-Tiny-Transformer](Lab-03-Tiny-Transformer/README.md) |
+| 04 | Fine-tuning | | | [Lab-04-Fine-Tune](Lab-04-Fine-Tune/README.md) |
+| 05 | RAG pipeline: a local NSBM university assistant, plus a chunking comparison (Context-Aware / Hierarchical RAG) | 31 Oct 2026 | Individual, local Python app + group activity (Group 2, done individually) | [Lab-05-RAG-Pipeline](Lab-05-RAG-Pipeline/README.md) |
+| 06 | AI agents | | | [Lab-06-AI-Agents](Lab-06-AI-Agents/README.md) |
+
+The [Final Reflection](Final-Reflection.md) summarises the practical knowledge and skills I gained across the module.
 
 ## Repository structure
+
 ```
-labs/lab-XX/
-    lab-XX.ipynb     notebook: code + explanations
-    report.md        written lab report
-    images/          figures used in the report
-templates/           starting points for new notebooks and reports
+PUSL3205-LLM-GenAI-Portfolio/
+├── README.md                  this overview
+├── Final-Reflection.md        end-of-module reflection
+├── requirements.txt           Python libraries used across the labs
+└── Lab-XX-<Topic>/
+    ├── README.md              lab documentation
+    ├── notebooks/             Jupyter / Colab notebooks (with outputs saved)
+    ├── src/                   Python scripts, for labs that are not notebook-based
+    ├── results/               plots, metrics and model outputs
+    ├── screenshots/           screenshots as evidence of the work
+    └── group-activity/        group labs: members, outcomes, discussion summary
 ```
 
-## How to run
-- **Colab (GPU):** File → Open notebook → GitHub, then select a notebook.
-  Enable GPU via Runtime → Change runtime type.
-- **Local:** `pip install -r requirements.txt`, then open in VS Code / Jupyter.
+A lab only contains the subfolders it needs.
 
-## Full lab outputs (Google Drive)
+## How to run the notebooks
 
-GitHub holds the notebooks, reports and plots. Trained models, evaluation
-metrics and other output files are too large for GitHub, so they are kept in a shared Google Drive folder (view only):
-
-📁 **[PUSL3205 lab outputs on Google Drive]
-(https://drive.google.com/drive/folders/15C7eQbP99LQvbPTeWOIoKN7JGoZgatc8?usp=sharing)**
-
-Each lab's folder contains `models/`, `outputs/` (metrics, predictions) and `plots/`.
+- **Google Colab:**
+  1. Open Colab and choose **File → Open notebook → GitHub**.
+  2. Select a notebook from a lab's `notebooks/` folder.
+  3. For GPU labs, enable the GPU in **Runtime → Change runtime type**.
+- **Locally:** run `pip install -r requirements.txt`, then open the notebook in VS Code or Jupyter.
+- **Lab 05** is a local Python application (Ollama, ChromaDB, Streamlit) rather than a notebook lab. It has its own `requirements.txt`, and its README explains the setup.

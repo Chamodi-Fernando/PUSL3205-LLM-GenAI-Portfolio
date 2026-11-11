@@ -24,3 +24,9 @@ Thumbs.db
 # Local stand-in for the Google Drive lab folders
 drive_outputs/
 data_local/
+
+# Lab 05 – RAG
+rag_env/
+chroma_db/
+**/data/pdfs/
+__pycache__/
