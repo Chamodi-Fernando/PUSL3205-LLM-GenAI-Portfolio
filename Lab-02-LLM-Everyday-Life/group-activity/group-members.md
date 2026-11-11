@@ -1,4 +1,4 @@
-# Group Members — Lab 02 (Group 4)
+# Group Members: Lab 02 (Group 4)
 
 **Challenge:** "The Dehydrated Student"
 **Product:** *Sipwise*

@@ -23,7 +23,7 @@ The README is supported by the lab's notebooks or code, results and screenshots.
 |-----|-------|------|------|---------------|
 | 01 | Sentiment analysis with traditional ML (Bag of Words + Linear SVM) | 19 Sep 2026 | Individual, notebook | [Lab-01-Machine-Learning](Lab-01-Machine-Learning/README.md) |
 | 02 | LLMs in everyday life: *Sipwise* | 03 Oct 2026 | Group activity (Group 4) | [Lab-02-LLM-Everyday-Life](Lab-02-LLM-Everyday-Life/README.md) |
-| 03 | Developing a tiny Transformer language model | | Individual, notebook | [Lab-03-Tiny-Transformer](Lab-03-Tiny-Transformer/README.md) |
+| 03 | Developing a tiny Transformer language model (character-level, TinyStories) | 23 Oct 2026 | Individual, notebook | [Lab-03-Tiny-Transformer](Lab-03-Tiny-Transformer/README.md) |
 | 04 | Fine-tuning | | | [Lab-04-Fine-Tune](Lab-04-Fine-Tune/README.md) |
 | 05 | RAG pipeline: a local NSBM university assistant, plus a chunking comparison (Context-Aware / Hierarchical RAG) | 31 Oct 2026 | Individual, local Python app + group activity (Group 2, done individually) | [Lab-05-RAG-Pipeline](Lab-05-RAG-Pipeline/README.md) |
 | 06 | AI agents | | | [Lab-06-AI-Agents](Lab-06-AI-Agents/README.md) |
@@ -41,7 +41,8 @@ PUSL3205-LLM-GenAI-Portfolio/
     ├── README.md              lab documentation
     ├── notebooks/             Jupyter / Colab notebooks (with outputs saved)
     ├── src/                   Python scripts, for labs that are not notebook-based
-    ├── results/               plots, metrics and model outputs
+    ├── figures/               plots and charts produced by the notebooks or code
+    ├── results/               metrics, tables and model outputs
     ├── screenshots/           screenshots as evidence of the work
     └── group-activity/        group labs: members, outcomes, discussion summary
 ```

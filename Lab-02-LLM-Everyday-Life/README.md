@@ -1,8 +1,8 @@
-# Lab 02 — LLMs in Everyday Challenges: *Sipwise* (Group 4)
+# Lab 02: LLMs in Everyday Challenges: *Sipwise* (Group 4)
 
 | | |
 |---|---|
-| **Laboratory session** | Lab 02 — LLMs in Everyday Life: designing a product with an LLM |
+| **Laboratory session** | Lab 02: LLMs in Everyday Life: designing a product with an LLM |
 | **Module** | PUSL3205 Large Language Models and Generative AI |
 | **Student** | ICKS Fernando |
 | **Date** | 3 October 2026 |
@@ -13,17 +13,17 @@
 
 ## 1. Objective
 
-This lab asked us to use a Large Language Model (LLM) as a product-development partner for an everyday student problem. Each group received a different challenge. They had to produce a product concept, a name, key features, a target user and a visual prototype or mock-up, then present it in 2–3 minutes.
+This lab asked each group to use a Large Language Model (LLM) as a product-development partner for an everyday student problem. Each group received a different challenge. They had to produce a product concept, a name, key features, a target user and a visual prototype or mock-up, then present it in 2–3 minutes.
 
-Our group (Group 4) was given **"The Dehydrated Student"**. Students spend hours in lectures, labs and study sessions and often drink only once they feel thirsty. The task was to design a product that helps students keep a better drinking habit through the day. The aim of the lab was less about building a working product and more about practising how to *apply* an LLM to a real situation, and thinking critically about the result.
+Group 4 was given **"The Dehydrated Student"**. Students spend hours in lectures, labs and study sessions and often drink only once they feel thirsty. The task was to design a product that helps students keep a better drinking habit through the day. The aim of the lab was less about building a working product and more about practising how to *apply* an LLM to a real situation, and thinking critically about the result.
 
 ## 2. Tasks and Implementation
 
 The group used **Claude** (Anthropic's LLM) as the development partner. The work was done quickly in a single session rather than as a planned, multi-step process. One group member described the challenge to Claude and used it to generate the whole concept and the slide deck. This covered the problem framing, the product name, the features, the target user, the screen mock-ups and the diagrams. The group then reviewed the slides and split them into parts, and each member presented one part in the final presentation.
 
-## 3. Results and Evidence — the Sipwise product
+## 3. Results and Evidence: the Sipwise product
 
-**Name and tagline.** *Sipwise* — "drink water on your class schedule, not when you're already thirsty."
+**Name and tagline.** *Sipwise*: "drink water on your class schedule, not when you're already thirsty."
 
 **Problem identified.** The slides break the problem into three parts:
 - Students go hours without drinking during back-to-back sessions.
@@ -41,18 +41,18 @@ The group used **Claude** (Anthropic's LLM) as the development partner. The work
 | AI timetable import | The user uploads a photo or PDF of their timetable and the drinking plan is built automatically |
 
 ![Figure 1](screenshots/app-today-and-nudges.png)
-*Figure 1 — App mock-up: daily progress ring, a goal that rises on hot days, one-tap manual logging, a sip plan from the timetable, and lock-screen reminders including a "left your bottle?" alert.*
+*Figure 1. App mock-up: daily progress ring, a goal that rises on hot days, one-tap manual logging, a sip plan from the timetable, and lock-screen reminders including a "left your bottle?" alert.*
 
 ![Figure 2](screenshots/refill-map-and-streaks.png)
-*Figure 2 — Campus refill map showing the nearest water point, and a friends' streak leaderboard for light social motivation.*
+*Figure 2. Campus refill map showing the nearest water point, and a friends' streak leaderboard for light social motivation.*
 
 ![Figure 3](screenshots/smart-cap.png)
-*Figure 3 — The smart cap: a blue pulse after each sip when on track, and an amber glow when falling behind. In class it glows instead of buzzing the phone.*
+*Figure 3. The smart cap: a blue pulse after each sip when on track, and an amber glow when falling behind. In class it glows instead of buzzing the phone.*
 
 **How a reminder is decided.** The app combines three inputs: the class timetable, the sip count from the cap, and the day's heat. If the student is not behind target, it stays quiet. If they are behind and in a lecture, only the cap glows, and a proper notification waits until the next break. If they are not in class, an AI-written reminder is sent straight away (Figure 4).
 
 ![Figure 4](screenshots/nudge-decision-flow.png)
-*Figure 4 — Decision flow for when and how the product reminds the user.*
+*Figure 4. Decision flow for when and how the product reminds the user.*
 
 **Where the LLM sits inside the product.** As well as being used to *design* Sipwise, an LLM is also part of the product itself. It has three jobs (Figure 5):
 1. Reading a timetable photo or PDF and extracting classes and break times.
@@ -60,7 +60,7 @@ The group used **Claude** (Anthropic's LLM) as the development partner. The work
 3. Turning a manual entry such as "had a Milo at the canteen" into a logged drink with an estimated amount.
 
 ![Figure 5](screenshots/llm-three-jobs.png)
-*Figure 5 — The three jobs the LLM performs inside Sipwise.*
+*Figure 5. The three jobs the LLM performs inside Sipwise.*
 
 ## 4. Observations
 
@@ -82,10 +82,10 @@ Group 4 used Claude to design **Sipwise**, a timetable-aware hydration app paire
 
 ### What I learned
 
-This lab showed me how fast an LLM can turn a short problem description into a full product concept with slides and mock-ups, something that would normally take a team much longer. It also showed me the limits of working that way. Because we accepted the first generated result, we did not really test whether the ideas were the best ones. When writing this report, I noticed weaknesses we had not discussed, such as sip counting by openings.
+This lab showed how fast an LLM can turn a short problem description into a full product concept with slides and mock-ups, something that would normally take a team much longer. It also showed the limits of working that way. Because the first generated result was accepted, the group did not really test whether the ideas were the best ones. When writing this report, I noticed weaknesses that had not been discussed, such as sip counting by openings.
 
-Two things I would do differently next time:
-1. **Keep the conversation.** Saving the prompts and responses would let me show *how* the LLM was used, which was the real point of the lab.
+Two things to do differently next time:
+1. **Keep the conversation.** Saving the prompts and responses would show *how* the LLM was used, which was the real point of the lab.
 2. **Use the LLM iteratively.** Ask it for several alternative ideas, ask it to criticise its own design, and refine the result step by step instead of relying on a single generation.
 
 ## References

@@ -1,8 +1,8 @@
-# Lab 01 — Sentiment Analysis Using Traditional Machine Learning
+# Lab 01: Sentiment Analysis Using Traditional Machine Learning
 
 | | |
 |---|---|
-| **Laboratory session** | Lab 01 — Sentiment Analysis Using Traditional Machine Learning (Bag of Words + Linear SVM) |
+| **Laboratory session** | Lab 01: Sentiment Analysis Using Traditional Machine Learning (Bag of Words + Linear SVM) |
 | **Module** | PUSL3205 Large Language Models and Generative AI |
 | **Student** | ICKS Fernando |
 | **Date** | 19 September 2026 |
@@ -52,13 +52,13 @@ The result was stored in a new `clean_text` column. Stopwords were not removed b
 - **Frequent words:** the most frequent words show clear sentiment patterns (Figure 3). *Great*, *good*, *best* and *love* dominate positive reviews, while *not*, *bad* and *dont* dominate negative ones.
 - **Negation:** a negation word appears in 33.9% of negative sentences but only 10.0% of positive sentences.
 
-![Figure 1 – Number of sentences per source and sentiment](results/01_class_balance.png)
+![Figure 1 – Number of sentences per source and sentiment](figures/01_class_balance.png)
 *Figure 1. Class balance per source.*
 
-![Figure 2 – Sentence length by sentiment](results/02_sentence_length.png)
+![Figure 2 – Sentence length by sentiment](figures/02_sentence_length.png)
 *Figure 2. Distribution of sentence length (words after cleaning) for each class.*
 
-![Figure 3 – Top 15 words per sentiment](results/03_top_words_by_sentiment.png)
+![Figure 3 – Top 15 words per sentiment](figures/03_top_words_by_sentiment.png)
 *Figure 3. Most frequent words in positive and negative reviews (stopwords removed, negations kept).*
 
 **Model performance.**
@@ -68,16 +68,16 @@ The result was stored in a new `clean_text` column. Stopwords were not removed b
 | Metric | Training set | Test set |
 |---|---|---|
 | Accuracy | 99.75% | **79.73%** |
-| Precision | — | 80.00% |
-| Recall | — | 79.19% |
-| F1 score | — | 79.60% |
+| Precision | n/a | 80.00% |
+| Recall | n/a | 79.19% |
+| F1 score | n/a | 79.60% |
 
 On the test set, the model misclassified 121 of 597 sentences: 59 false positives and 62 false negatives (Figure 4). Figure 5 shows the words with the largest positive and negative SVM weights.
 
-![Figure 4 – Confusion matrix](results/04_confusion_matrix.png)
+![Figure 4 – Confusion matrix](figures/04_confusion_matrix.png)
 *Figure 4. Confusion matrix on the test set.*
 
-![Figure 5 – Top SVM word weights](results/05_svm_top_word_weights.png)
+![Figure 5 – Top SVM word weights](figures/05_svm_top_word_weights.png)
 *Figure 5. The 15 most positive and 15 most negative SVM word weights.*
 
 **New sentences.** The model correctly classified sentences with clear sentiment words, such as *"The food was absolutely amazing and the staff were so friendly!"* (positive) and *"Worst phone I have ever bought, a total waste of money."* (negative). It also correctly labelled *"The movie was not good."* as negative, although with low confidence. It failed on *"Not bad at all, I actually enjoyed it."*, which it predicted as negative, and on the sarcastic *"Oh great, it broke after just one day."*, which it predicted as positive.

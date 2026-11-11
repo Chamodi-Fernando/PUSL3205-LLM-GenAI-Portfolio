@@ -1,0 +1,145 @@
+--- Baseline (Run 1), prompt 'Once upon a time' ---
+Once upon a time, an a listrounds to strry bookiets for ye. It the sair, Max shat?" The was to she dack and like, to gething then was and time, shen hready.
+
+The girl garted felly. It was say, fuces. They hall dad Rowh. She go out nothes the friens.
+
+Onca bu cave it then thy dack as trow aroke hopper and poctythere
+
+--- Baseline (Run 1), prompt 'The little dog' ---
+The little doget. He hearue shell barter mels. Lile laugh other. They eash were ara friend. 
+
+The prrienple cryweres.
+
+Bese rax had reet with leer fends deicels, a Ber arom her and was said, Ben sport.
+
+"Loom, an a can was ture, She chople.
+
+The shores. He day, sug. Inam days.
+Frien: was big and gets tolieved, an
+
+--- Baseline (Run 1), prompt 'Lily wanted to' ---
+Lily wanted took elf up soinp and the so likever askmy with and feelturs ined her ached smar the freept noictueed that thand. He mall talld. 
+
+One day, the corl. She roch was and sost paing priddy of to went she bre eake wanaved he was a grewside his and a grien. She smy froake plounayes. The liken, he looklyses,
+
+--- Baseline (Run 1) after 500 steps ---
+Once upon a timey, icald couss. Shey stery bout its fas ye. It thp say bery fow the erliacked to had cined, litlery lann arof annd "Ever bis to salden. Ity, was, cin juver is eid. Ton soug a pimack milelly ally goou 
+
+--- Baseline (Run 1) after 1,000 steps ---
+Once upon a timed an the cousenescing thrommy thing founge. It the sairbe day, at and time, the felfror and timuer oud naired and withes bicet had thore didgere, the juarp as eh big. She gith, pliked the kited ded to
+
+--- Baseline (Run 1) after 1,500 steps ---
+Once upon a time, an a listrounds to strry bookiets for ye. It the sair, Max shat?" The was to she dack and like, to gething then was and time, shen hready.
+
+The girl garted felly. It was say, fuces. They hall dad Ro
+
+--- Run 6 after 1,500 steps ---
+Once upon a time, an a listrounds to strry bookiets for ye. It the sair, Max shat?" The was to she dack and like, to gething then was and time, shen hready.
+
+The girl garted felly. It was say, fuces. They hall dad Ro
+
+--- Run 6 after 3,000 steps ---
+Once upon a time, there and saw a gom tired Lucy thanks yet she jpency befast water eyed the little going him and to dun it? She ballack bicd not like. It wanted they gardles everion. It water plan it they slidd. She
+
+--- Run 6 after 4,500 steps ---
+Once upon a time, there wearsen with stered to himsed streend. The says, "Letle momment his friends. They hars. Whink to are then should becopoling enryone.
+
+The can juarries everything creat, The smiles.
+One day, Ru
+
+--- Baseline (given example settings) (val loss 1.541) ---
+Once upon a time, an a listrounds to strry bookiets for ye. It the sair, Max shat?" The was to she dack and like, to gething then was and time, shen hready.
+
+The girl garted felly. It was say, fuces. They hall dad Rowh. She go out nothes the friens.
+
+Onca bu cave it then thy dack as trow aroke hopper and poctythere
+
+--- 1 layer (val loss 1.641) ---
+Once upon a time,
+
+The lick of elched they wanted the saye. It the sayob udprow the exting, the very cane walky oring to from any withey biszents, "Itry askinb to mut garry somp big the cree with the wisly sell gell who like liout nothe beek frieds in saybe and chim loon thy dact asked Lily keat.
+
+Iries spock the r
+
+--- 4 layers (val loss 1.435) ---
+Once upon a time, there acause. She watere boy hims fastyer she jotty rommy fox the erlouse. He very caned, like timed there bax.
+
+"Helt bick not liknry and was to girl from feide. It was say, The smiled and jurger. The little out hold somey friend.
+
+One day not torry and "3 day, as the warn's too said top the said
+
+--- 1 head (val loss 1.546) ---
+Once upon a time, an a licturenes to strry boy hims faskye. It happy. He up tow the ext high and had caned they oriought it?" But was strited that henrouds.
+
+The chuy garted fel bigb. It wathe pack it to kite you wing told it boy like care.
+
+Tom. This saabbe nave very lovedy dact as too hare a hopperbes spon at the
+
+--- 4 heads (val loss 1.544) ---
+Once upon a time, there as rounds to strry bouthing fas rets."
+
+
+They ram saw wathere like, the ferfor, and hifue in and away a now tack bick not, Ben. It was hell with fries everit. She got with the licked.
+
+
+"Chen whould it and noff cabe.
+
+The doll rear went.
+
+Bur ve lardy dached becoul rese toirer vorry clote."
+
+
+--- 4,500 steps (val loss 1.311) ---
+Once upon a time, there wearsen with stered to himsed streend. The says, "Letle momment his friends. They hars. Whink to are then should becopoling enryone.
+
+The can juarries everything creat, The smiles.
+One day, Ruch. She go out hold someone with her and to becausually thy dack asked so ream to play with theme. A
+
+--- Improved (Run 7), Greedy (temperature 0) ---
+Once upon a time, there was a little girl named Lily. She loved to play with her friends and saw a big box of the story is the best friends. One day, she was so happy that he was so happy to help her mom. She was so happy to help her mom and dad said, "I want to play with your friends. You are so proud of you. You 
+
+--- Improved (Run 7), Temperature 0.5 ---
+Once upon a time, there was a little girl named Lily. She loved to play with her family. One day, her mom was a little boy named Timmy. Timmy loved to play with his friends. One day, they went to the window. Tim was so excited. He was so excited to help his mom.
+
+One day, the boy was so happy and said, "I'm sorry, 
+
+--- Improved (Run 7), Temperature 0.8 + top-k 10 ---
+Once upon a time, there was a chicken who was there was a tiny garden and saw him and thanked him for him to see his mum and said, "Max, but the boy had a big hole with many few big tree."
+
+They see the ladyer remember and smiled. They said, "Okay, Lily. I won't will be a by lace and come to make a girl came back t
+
+--- Improved (Run 7), Temperature 1.0 (plain sampling) ---
+Once upon a time, there were found a stray boy named Timmy. It was not being so much blocks. He had a deep tree, and decided to take a special ladder.
+
+Timmy and Lily gave him him to help. He was eager. He sees he was too big box. He has mum friends a small on the puzzle any knot as the warm. He crawled out the por
+
+--- Improved (Run 7), Temperature 1.3 ---
+Once upon a time, there were found a stray boy. The fastyer she'd done before watched that her: "Don't be harible is dencise I know".
+
+Molly thought his dad's hole with him some big tree. They play with each joy. They tell it bounceful someone them in that to believe.
+That 3 years? The sharping on I best pond the r
+
+--- Improved (Run 7), temperature 0.8 + top-k 10, prompt 'Once upon a time' ---
+Once upon a time, there was a chicken who was there was a tiny garden and saw him and thanked him for him to see his mum and said, "Max, but the boy had a big hole with many few big tree."
+
+They see the ladyer remember and smiled. They said, "Okay, Lily. I won't will be a by lace and come to make a girl came back to her mommy. They both went out of the dishwashing on them to the park in the park. They did not lea
+
+--- Improved (Run 7), temperature 0.8 + top-k 10, prompt 'The little dog' ---
+The little dog was so excited to that she wanted to play with her dolls, but she came back into her room.
+
+She was so happy to her mom. She asked her mom. She said they all her mom worked into the sky.
+
+"Look, Max!" Lily asked, "No, it is too hole. You. It is silly. I'm here to be brave and play with the cards and held around their bowl. 
+
+She saw the dog was so separt the beautiful clothes and she felt sad. A 
+
+--- Improved (Run 7), temperature 0.8 + top-k 10, prompt 'Lily wanted to' ---
+Lily wanted to see what something important to wear. She had a great smile on her firework bathroom, but his mum said. She said, "You are very pretty!"
+
+His mommy closed around and started to the box and stretched the comparage with her toy works. She saw a girl who liked that he run and splashed on her hands. She put the lake and put being on important to the pathers.
+Once upon a time there was a little girl n
+
+--- Reloaded final model, temperature 0.8 + top-k 10 ---
+Once upon a time, there was a chicken who was there was a tiny garden and saw him and thanked him for him to see his mum and said, "Max, but the boy had a big hole with many few big tree."
+
+They see the ladyer rememb

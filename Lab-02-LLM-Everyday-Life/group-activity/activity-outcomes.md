@@ -1,4 +1,4 @@
-# Activity Outcomes — Lab 02 (Group 4)
+# Activity Outcomes: Lab 02 (Group 4)
 
 ## Task
 Use an LLM as a product-development partner for an everyday student problem. The group had to produce:

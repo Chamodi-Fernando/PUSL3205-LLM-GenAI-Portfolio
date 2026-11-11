@@ -1,4 +1,4 @@
-# Discussion Summary — Lab 02 (Group 4)
+# Discussion Summary: Lab 02 (Group 4)
 
 ## Strengths
 - **Timing is the core idea.** Tying reminders to class breaks fixes the main reason students ignore normal reminder apps.

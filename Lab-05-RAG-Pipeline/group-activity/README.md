@@ -22,7 +22,7 @@ The lab sheet lists seven deliverables for the group activity. This is where eac
 | Proposed architecture diagram | [`architecture/architecture.png`](architecture/architecture.png) (Mermaid source: [`architecture.mmd`](architecture/architecture.mmd)), explained in [section 2.1](#21-proposed-architecture) |
 | Source code and setup instructions | [`src/strategies.py`](src/strategies.py) (the three strategies), [`src/evaluate.py`](src/evaluate.py) (the experiment); setup in [section 2.6](#26-setup-and-how-to-run) |
 | Evaluation dataset (questions, reference answers, supporting documents) | [`evaluation-dataset/`](evaluation-dataset/README.md): the 32 questions with reference answers, and the handbook PDF they are answered from |
-| Experimental results comparing baseline and proposed approaches | [`results/`](results/) (per-question CSVs, summaries, figures) and the analysis notebook [`notebooks/chunking-comparison.ipynb`](notebooks/chunking-comparison.ipynb) |
+| Experimental results comparing baseline and proposed approaches | [`results/`](results/) (per-question CSVs and summaries), [`figures/`](figures/) and the analysis notebook [`notebooks/chunking-comparison.ipynb`](notebooks/chunking-comparison.ipynb) |
 | Technical report: methodology, findings, limitations | this README |
 | Working enhanced RAG application | the three retrieval pipelines in `src/strategies.py`, each run end to end (retrieval, prompt, Llama answer) by `src/evaluate.py` with the same prompt and LLM as the Lab 05 app. Because I did this activity on my own, I focused on the experiment and kept the chat app itself on fixed-size chunking |
 | Live demonstration | the chat app from the main lab, which can be demonstrated live (screenshots in the [main lab README](../README.md#3-results-and-evidence)) |
@@ -69,7 +69,7 @@ unique heading. This gives section titles like *Bachelor of Science (Honours) in
 which is exactly the information a fixed-size chunk of that table is missing. The detector found 14 sections that
 match the handbook's table of contents.
 
-![Chunk lengths](results/figures/fig2_chunk_lengths.png)
+![Chunk lengths](figures/fig2_chunk_lengths.png)
 
 *Figure 2. Length of the embedded chunks for each strategy.*
 
@@ -153,7 +153,7 @@ Ollama.
 | `evaluation-dataset/questions.json` | the 32 questions |
 | `results/<strategy>.csv` | one row per question: retrieved pages, answer, scores, manual mark, timings |
 | `results/summary.csv`, `results/by_type.csv` | summary per strategy and per question type |
-| `results/figures/` | figures 2 to 8 |
+| `figures/` | figures 2 to 8 |
 | `notebooks/chunking-comparison.ipynb` | analysis: metrics, figures and error analysis |
 
 ## 3. Results and Evidence
@@ -176,7 +176,7 @@ Ollama.
 questions, against 17 for the baseline (Figure 3). Parent-child had the lowest hit rate, even though its two-page
 parents make a page hit easier to score.
 
-![Retrieval quality](results/figures/fig3_retrieval.png)
+![Retrieval quality](figures/fig3_retrieval.png)
 
 *Figure 3. Retrieval quality on the 28 answerable questions.*
 
@@ -184,14 +184,14 @@ parents make a page hit easier to score.
 19 of 28 answerable questions correctly; section-based refused wrongly less often. Parent-child answered 15 and wrongly
 refused 6 answerable questions (Figure 4).
 
-![Answer quality](results/figures/fig4_answers.png)
+![Answer quality](figures/fig4_answers.png)
 
 *Figure 4. Answer quality. The key-fact score is the automatic partial-credit score.*
 
 **By question type.** Section-based was best on table lookups (0.71 against 0.43), fixed-size on programme-specific
 questions (0.83 against 0.67), and lists and cross-section questions were hard for every strategy (Figure 5).
 
-![Accuracy by question type](results/figures/fig5_by_type.png)
+![Accuracy by question type](figures/fig5_by_type.png)
 
 *Figure 5. Answer accuracy by question type (groups of 2 to 7 questions).*
 
@@ -200,7 +200,7 @@ section-based answered q13 and q14 (the Computer Networks and Computer Science a
 answered q07 and q18; section-based and parent-child answered q19; fixed-size and parent-child answered q25; and
 parent-child lost q08, q10 and q20, which the other two answered.
 
-![Outcome per question](results/figures/fig6_per_question.png)
+![Outcome per question](figures/fig6_per_question.png)
 
 *Figure 6. Outcome of every question under each strategy.*
 
@@ -208,7 +208,7 @@ parent-child lost q08, q10 and q20, which the other two answered.
 (gold page retrieved, but the LLM said it could not find the answer) or a wrong answer (gold page retrieved, answer
 wrong).
 
-![Error types](results/figures/fig8_errors.png)
+![Error types](figures/fig8_errors.png)
 
 *Figure 8. Wrong answers by cause.*
 
@@ -221,7 +221,7 @@ wrong).
 **Cost.** Parent-child sent about 60% more text to the LLM than the baseline; section-based added about 13% for the
 titles. Generation (about 1.7 s) and retrieval (80 to 90 ms) times were similar for all three on my PC (Figure 7).
 
-![Cost per question](results/figures/fig7_cost.png)
+![Cost per question](figures/fig7_cost.png)
 
 *Figure 7. Average context size and generation time per question.*
 
