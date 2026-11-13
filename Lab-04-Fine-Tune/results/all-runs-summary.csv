@@ -1,0 +1,5 @@
+Run,Method,Rank r,Trainable params,Trainable %,Model size (GB),Peak GPU memory in training (GB),Training time (s),Best epoch,Val loss before,Val loss after,Val perplexity,Key-fact score
+Run 1: LoRA r=16,LoRA,16,"8,798,208",1.75,2.01,3.73,59,4,1.851,0.741,2.10,8/22
+Run 2: QLoRA r=16,QLoRA,16,"8,798,208",1.75,0.76,2.01,93,4,1.913,0.808,2.24,8/22
+Run 3: QLoRA r=4,QLoRA,4,"2,199,552",0.44,0.73,1.90,44,6,1.913,0.982,2.67,7/22
+Run 4: QLoRA r=64,QLoRA,64,"35,192,832",6.65,0.86,2.52,74,3,1.913,0.635,1.89,9/22

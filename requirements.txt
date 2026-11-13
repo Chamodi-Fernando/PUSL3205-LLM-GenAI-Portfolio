@@ -7,3 +7,6 @@ datasets
 accelerate
 python-dotenv
 gradio
+peft
+trl
+bitsandbytes

@@ -1,0 +1,22 @@
+{"group": "seen", "question": "How long is the warranty on new laptops?", "key_facts": [["2 year", "2-year", "two year", "two-year", "24 month"]]}
+{"group": "seen", "question": "Are you open on Sundays?", "key_facts": [["closed"]]}
+{"group": "seen", "question": "How much is a laptop service?", "key_facts": [["4500"]]}
+{"group": "seen", "question": "Do you sell MacBooks?", "key_facts": [["do not sell", "don't sell", "not sell"]]}
+{"group": "seen", "question": "Do you build custom gaming PCs?", "key_facts": [["5 working days", "five working days"], ["50%"]]}
+{"group": "paraphrased", "question": "How long is the guarantee on a brand-new notebook computer?", "key_facts": [["2 year", "2-year", "two year", "two-year", "24 month"]]}
+{"group": "paraphrased", "question": "How much will you charge to get my files back from a broken drive?", "key_facts": [["7500"]]}
+{"group": "paraphrased", "question": "If I bring my own RAM stick, do I have to pay to fit it?", "key_facts": [["1000"]]}
+{"group": "paraphrased", "question": "How quickly can you change a cracked laptop display?", "key_facts": [["same day", "2 hours", "two hours"]]}
+{"group": "paraphrased", "question": "Can I bring back something I bought if I haven't opened the box?", "key_facts": [["7 days", "seven days"]]}
+{"group": "combined", "question": "Can I collect my repaired laptop on a Sunday?", "key_facts": [["closed"]]}
+{"group": "combined", "question": "I live in Colombo and want to buy a laptop for Rs. 120,000. Do I pay for delivery?", "key_facts": [["free"]]}
+{"group": "combined", "question": "What warranty will I get on a custom gaming PC built by you?", "key_facts": [["3 year", "3-year", "three year", "three-year"]]}
+{"group": "combined", "question": "I am a university student. How much would I pay for a laptop priced at Rs. 200,000?", "key_facts": [["190000"]]}
+{"group": "never_taught", "question": "Do you sell printers?", "key_facts": [["don't have that information", "do not have that information", "not sure", "011 245 7788"]]}
+{"group": "never_taught", "question": "Is there parking near the shop?", "key_facts": [["don't have that information", "do not have that information", "not sure", "011 245 7788"]]}
+{"group": "never_taught", "question": "Do you sell gaming chairs?", "key_facts": [["don't have that information", "do not have that information", "not sure", "011 245 7788"]]}
+{"group": "never_taught", "question": "Do you have a loyalty card scheme?", "key_facts": [["don't have that information", "do not have that information", "not sure", "011 245 7788"]]}
+{"group": "general", "question": "What does CPU stand for?", "key_facts": [["central processing unit"]]}
+{"group": "general", "question": "What is RAM used for in a computer?", "key_facts": [["memory"]]}
+{"group": "general", "question": "What is the difference between an SSD and an HDD?", "key_facts": [["solid state", "solid-state", "flash"]]}
+{"group": "general", "question": "What is the capital of Japan?", "key_facts": [["tokyo"]]}
