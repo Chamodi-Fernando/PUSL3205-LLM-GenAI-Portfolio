@@ -1,0 +1,20 @@
+# Lab 06 local environment (Windows, Python 3.12 or 3.13). Ollama is installed separately.
+langchain
+langchain-core
+langchain-ollama
+langchain-google-genai
+python-dotenv
+# Part A desktop tools
+pyautogui
+pygetwindow
+psutil
+tzdata
+# Part C (reuses the Lab 05 Chroma database)
+langchain-chroma
+langchain-community
+langchain-text-splitters
+pymupdf
+# Part D Google Calendar
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2

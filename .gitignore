@@ -28,5 +28,10 @@ data_local/
 # Lab 05 – RAG
 rag_env/
 chroma_db/
-**/data/pdfs/
 __pycache__/
+
+# Lab 06 – AI Agents
+agent_env/
+**/memory*.db
+credentials.json
+token.json
