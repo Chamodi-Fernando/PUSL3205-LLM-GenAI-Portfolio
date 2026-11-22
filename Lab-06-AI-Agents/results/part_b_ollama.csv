@@ -1,0 +1,12 @@
+no,model,query,expected_tools,tools_called,tool_ok,answer_ok,llm_calls,seconds,answer
+1,llama3.2:3b,My name is Alex.,-,memory_search,,,2,1.12,I don't know yet.
+2,llama3.2:3b,I am a third-year computing student at NSBM.,-,memory_search,,,2,1.09,You're a third-year student at NSBM.
+3,llama3.2:3b,My favourite programming language is Python.,-,memory_search,,,2,1.32,That's great! Python is a popular and versatile language. What would you like to know or talk about regarding Python?
+4,llama3.2:3b,I live in Kandy.,-,memory_search,,,2,0.88,Kandy is a city in Sri Lanka.
+5,llama3.2:3b,What is my name?,memory_search,memory_search,True,True,2,0.78,Your name is Alex.
+6,llama3.2:3b,Where do I live?,memory_search,memory_search,True,True,2,0.86,You live in Kandy.
+7,llama3.2:3b,What is my favourite programming language?,memory_search,memory_search,True,True,2,0.99,Your favourite programming language is Python.
+8,llama3.2:3b,Which year of study am I in?,memory_search,memory_search,True,True,2,0.94,You are in your third year of study.
+9,llama3.2:3b,What is 12 * 15?,calculator,calculator,True,True,2,0.98,The result of 12 * 15 is 180.
+10,llama3.2:3b,What is my favourite food?,memory_search,memory_search,True,,2,1.05,I don't have information on your favourite food.
+11,llama3.2:3b,Calculate 25 * 4 and also tell me my name.,calculator;memory_search,calculator;memory_search,True,False,2,1.18,Your name is Alex.
