@@ -4,7 +4,7 @@
 |---|---|
 | **Laboratory session** | Lab 05, RAG architecture: a local university knowledge assistant |
 | **Module** | PUSL3205 Large Language Models and Generative AI |
-| **Student** | ICKS Fernando |
+| **Student** | Ilekuttige Fernando (10967060) |
 | **Date** | 31 October 2026 |
 | **Type** | Individual, local Python application (no notebook), plus a group activity (Group 2, done individually) |
 | **Environment** | Local Windows PC, VS Code, Python 3.13, Ollama (`llama3.2:3b`, `qwen3-embedding:0.6b`), LangChain, ChromaDB, Streamlit |
@@ -146,8 +146,9 @@ python src/rag_pipeline.py        # optional: ask questions in the terminal
 streamlit run src/app.py          # chat app at http://localhost:8501
 ```
 
-The PDFs, the database, the downloaded reranker and the virtual environment (`data/pdfs/`, `chroma_db/`, `models/`,
-`rag_env/`) are not committed to GitHub.
+The handbook PDF in `data/pdfs/` is committed so the database can be rebuilt. The database, the downloaded reranker
+and the virtual environment (`chroma_db/`, `models/`, `rag_env/`) are not committed, because they are generated
+files that `ingest.py` and `pip` recreate.
 
 ### 2.8 Folder structure
 
@@ -164,7 +165,7 @@ Lab-05-RAG-Pipeline/
 │   └── app.py              Streamlit chat app with PDF upload
 ├── screenshots/            evidence of the app working
 ├── group-activity/         Group 2: chunking comparison (own README)
-├── data/pdfs/              NSBM PDFs (not committed)
+├── data/pdfs/              NSBM PDFs (the handbook)
 └── chroma_db/, models/, rag_env/   created locally (not committed)
 ```
 

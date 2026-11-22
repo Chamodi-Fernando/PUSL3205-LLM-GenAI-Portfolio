@@ -5,7 +5,7 @@
 
 | Name | Student ID | Part presented |
 |------|------------|----------------|
-| ICKS Fernando | 31358/10967060 | <!-- which slides/part --> |
+| Ilekuttige Fernando | 10967060 | <!-- which slides/part --> |
 | <!-- name --> | <!-- ID --> | <!-- part --> |
 | <!-- name --> | <!-- ID --> | <!-- part --> |
 | <!-- name --> | <!-- ID --> | <!-- part --> |

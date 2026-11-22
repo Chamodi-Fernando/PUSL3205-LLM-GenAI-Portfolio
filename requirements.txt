@@ -1,11 +1,18 @@
+# Libraries for the notebook labs (Lab 01, Lab 03 and Lab 04).
+# Lab 05 and Lab 06 are local Python applications with their own requirements.txt.
+# Lab 03 and Lab 04 need a GPU (Google Colab T4), where most of these are already installed.
 numpy
 pandas
 matplotlib
+seaborn
+scikit-learn
+nltk
+joblib
+psutil
 torch
 transformers
 datasets
 accelerate
-python-dotenv
 gradio
 peft
 trl

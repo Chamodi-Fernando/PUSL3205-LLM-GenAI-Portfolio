@@ -4,7 +4,7 @@
 |---|---|
 | **Laboratory session** | Lab 01: Sentiment Analysis Using Traditional Machine Learning (Bag of Words + Linear SVM) |
 | **Module** | PUSL3205 Large Language Models and Generative AI |
-| **Student** | ICKS Fernando |
+| **Student** | Ilekuttige Fernando (10967060) |
 | **Date** | 19 September 2026 |
 | **Type** | Individual, notebook |
 | **Environment** | Google Colab, Python 3 (pandas, NLTK, scikit-learn) |

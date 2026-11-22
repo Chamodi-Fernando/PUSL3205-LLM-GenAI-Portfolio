@@ -5,7 +5,7 @@
 | **Laboratory session** | Lab 05, RAG pipeline. Group activity: *From Naive RAG to Intelligent University Knowledge Retrieval* |
 | **Topic** | Group 2, Context-Aware / Hierarchical RAG: compare fixed-size chunking, section-based chunking and parent-child retrieval, and find which works best for long academic handbooks |
 | **Module** | PUSL3205 Large Language Models and Generative AI |
-| **Student** | ICKS Fernando |
+| **Student** | Ilekuttige Fernando (10967060) |
 | **Date** | 31 October 2026 |
 | **Type** | Group activity, done individually; local Python experiment with an analysis notebook |
 | **Environment** | Local Windows PC, Python 3.13, Ollama (`llama3.2:3b`, `qwen3-embedding:0.6b`), LangChain, ChromaDB |

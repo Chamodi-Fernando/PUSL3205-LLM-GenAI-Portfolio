@@ -4,7 +4,7 @@
 |---|---|
 | **Laboratory session** | Lab 02: LLMs in Everyday Life: designing a product with an LLM |
 | **Module** | PUSL3205 Large Language Models and Generative AI |
-| **Student** | ICKS Fernando |
+| **Student** | Ilekuttige Fernando (10967060) |
 | **Date** | 3 October 2026 |
 | **Type** | Group activity (Group 4): product design and presentation, no notebook |
 | **Group activity** | [members](group-activity/group-members.md) · [outcomes](group-activity/activity-outcomes.md) · [discussion](group-activity/discussion-summary.md) · [slides](group-activity/sipwise-group4.pdf) |
@@ -90,5 +90,5 @@ Two things to do differently next time:
 
 ## References
 
-- Group 4 (2026). *Sipwise — Group 4 Pitch* [slides]. Available in this folder: `group-activity/sipwise-group4.pdf`.
+- Group 4 (2026). *Sipwise: Group 4 Pitch* [slides]. Available in this folder: `group-activity/sipwise-group4.pdf`.
 - Anthropic. *Claude* [Large Language Model]. https://claude.ai (used to generate the concept and slides).

@@ -4,8 +4,8 @@
 |---|---|
 | **Laboratory session** | Lab 03: Developing a Tiny Transformer Language Model |
 | **Module** | PUSL3205 Large Language Models and Generative AI |
-| **Student** | ICKS Fernando |
-| **Date** | 23 October 2026 |
+| **Student** | Ilekuttige Fernando (10967060) |
+| **Date** | 10 October 2026 |
 | **Type** | Individual, notebook |
 | **Environment** | Google Colab (T4 GPU), Python 3 (PyTorch, Hugging Face `datasets`, pandas, Matplotlib, Gradio) |
 | **Notebook** | [`notebooks/lab-03.ipynb`](notebooks/lab-03.ipynb) |

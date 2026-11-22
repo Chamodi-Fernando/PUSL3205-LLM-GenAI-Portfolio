@@ -4,8 +4,8 @@
 |---|---|
 | **Laboratory session** | Lab 04: Fine-Tuning an LLM using LoRA/QLoRA |
 | **Module** | PUSL3205 Large Language Models and Generative AI |
-| **Student** | ICKS Fernando |
-| **Date** | 13 November 2026 |
+| **Student** | Ilekuttige Fernando (10967060) |
+| **Date** | 17 October 2026 |
 | **Type** | Individual, notebook |
 | **Environment** | Google Colab (T4 GPU) |
 | **Notebook** | [notebooks/lab-04.ipynb](notebooks/lab-04.ipynb) |
